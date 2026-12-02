@@ -72,21 +72,21 @@ Below are non-custodial open-source wallets that use features specific to Bitcoi
 
 ### Mobile
 
-* [Cake Wallet](https://cakewallet.com/) [\[code\]](https://github.com/cake-tech/cake_wallet) ⭐ 2,046 | 🐛 378 | 🌐 Dart | 📅 2026-12-01 [\[apk\]](https://github.com/cake-tech/cake_wallet/releases) ⭐ 2,046 | 🐛 378 | 🌐 Dart | 📅 2026-12-01 - An open source wallet for iOS and Android supporting XMR and other currencies.
-* [Stack Wallet](https://stackwallet.com/) [\[code\]](https://github.com/cypherstack/stack_wallet) ⭐ 473 | 🐛 218 | 🌐 Dart | 📅 2026-12-01 - Multicoin wallet with UTXO (coin) control.
-* [Coin Wallet](https://coin.space/) [\[code\]](https://github.com/CoinSpace/CoinSpace) ⭐ 468 | 🐛 23 | 🌐 Vue | 📅 2026-11-25 - A self-custodial multicurrency wallet for multiple platforms (iOS and Android).
+* [Cake Wallet](https://cakewallet.com/) [\[code\]](https://github.com/cake-tech/cake_wallet) ⭐ 2,047 | 🐛 384 | 🌐 Dart | 📅 2026-12-02 [\[apk\]](https://github.com/cake-tech/cake_wallet/releases) ⭐ 2,047 | 🐛 384 | 🌐 Dart | 📅 2026-12-02 - An open source wallet for iOS and Android supporting XMR and other currencies.
+* [Stack Wallet](https://stackwallet.com/) [\[code\]](https://github.com/cypherstack/stack_wallet) ⭐ 473 | 🐛 215 | 🌐 Dart | 📅 2026-12-02 - Multicoin wallet with UTXO (coin) control.
+* [Coin Wallet](https://coin.space/) [\[code\]](https://github.com/CoinSpace/CoinSpace) ⭐ 468 | 🐛 23 | 🌐 Vue | 📅 2026-12-02 - A self-custodial multicurrency wallet for multiple platforms (iOS and Android).
 * 🔵 [Electron-Cash](https://electroncash.org) - Android [\[code\]](https://github.com/Electron-Cash/Electron-Cash/tree/master/android) ⭐ 392 | 🐛 478 | 🌐 Python | 📅 2026-11-18 and iOS [\[code\]](https://github.com/Electron-Cash/Electron-Cash/tree/master/ios) ⭐ 392 | 🐛 478 | 🌐 Python | 📅 2026-11-18 versions available with more limited functionality.
-* 🔵 [Paytaca](https://www.paytaca.com/) [\[apk\]](https://github.com/paytaca/paytaca-app/releases) ⭐ 59 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-01 [\[code\]](https://github.com/paytaca/paytaca-app) ⭐ 59 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-01 - A mobile wallet for Android, iOS and ChromeOS
-* 🔵 [Cashonize](https://github.com/cashonize/cashonize-wallet/tags) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-11-30 [\[code\]](https://github.com/cashonize/cashonize-wallet) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-11-30 - Offering an Android wallet for CashTokens.
+* 🔵 [Paytaca](https://www.paytaca.com/) [\[apk\]](https://github.com/paytaca/paytaca-app/releases) ⭐ 59 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-02 [\[code\]](https://github.com/paytaca/paytaca-app) ⭐ 59 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-02 - A mobile wallet for Android, iOS and ChromeOS
+* 🔵 [Cashonize](https://github.com/cashonize/cashonize-wallet/tags) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-12-02 [\[code\]](https://github.com/cashonize/cashonize-wallet) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-12-02 - Offering an Android wallet for CashTokens.
 * 🔵 [Selene Wallet](https://selene.cash/) [\[code\]](https://git.xulu.tech/selene.cash/selene-wallet/) - Easy, no-hassle, instant payments in the palm of your hand.
 * 🔵 [zapit](https://zapit.io/#/)\* - A native, non-custodial Bitcoin Cash wallet for iOS and Android. \*Not open source
 * [Flowee Pay](https://flowee.org/products/pay/) [\[code\]](https://codeberg.org/Flowee/pay/) [\[apk\]](https://flowee.org/products/pay/) [\[docs\]](https://codeberg.org/Flowee/Pay/wiki) - A user friendly wallet for Android and Linux desktop.
 
 ### Desktop
 
-* [Coin Wallet](https://coin.space/) [\[code\]](https://github.com/CoinSpace/CoinSpace) ⭐ 468 | 🐛 23 | 🌐 Vue | 📅 2026-11-25 - A self-custodial multicurrency wallet for multiple platforms (Windows, macOS and Linux).
+* [Coin Wallet](https://coin.space/) [\[code\]](https://github.com/CoinSpace/CoinSpace) ⭐ 468 | 🐛 23 | 🌐 Vue | 📅 2026-12-02 - A self-custodial multicurrency wallet for multiple platforms (Windows, macOS and Linux).
 * 🔵 [Electron Cash CashToken](https://electroncash.org) [\[release\]](https://github.com/Electron-Cash/Electron-Cash/releases/tag/4.3.0) ⭐ 392 | 🐛 478 | 🌐 Python | 📅 2026-11-18 [\[code\]](https://github.com/Electron-Cash/Electron-Cash/) ⭐ 392 | 🐛 478 | 🌐 Python | 📅 2026-11-18 - Electron Cash with CashTokens.
-* 🔵 [Cashonize (quasar)](https://github.com/cashonize/cashonize-wallet/tags) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-11-30 [\[code\]](https://github.com/cashonize/cashonize-wallet) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-11-30 - Cashonize rewrite with Quasar & Vue-js
+* 🔵 [Cashonize (quasar)](https://github.com/cashonize/cashonize-wallet/tags) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-12-02 [\[code\]](https://github.com/cashonize/cashonize-wallet) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-12-02 - Cashonize rewrite with Quasar & Vue-js
 * [Flowee Pay](https://flowee.org/products/pay/) [\[code\]](https://codeberg.org/flowee/pay) - A payment solution, a wallet, a basis for your new product. But currently just a desktop wallet.
 
 #### Electron-Cash Plugins
@@ -104,15 +104,15 @@ Below are non-custodial open-source wallets that use features specific to Bitcoi
 
 ### Browser
 
-* [Coin Wallet](https://coin.space/) [\[code\]](https://github.com/CoinSpace/CoinSpace) ⭐ 468 | 🐛 23 | 🌐 Vue | 📅 2026-11-25 - A self-custodial multicurrency wallet for multiple platforms (Web and Tor).
-* 🔵 [Cashonize](https://cashonize.com/) [\[code\]](https://github.com/cashonize/cashonize-wallet) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-11-30 -  An experimental web wallet for CashTokens.
+* [Coin Wallet](https://coin.space/) [\[code\]](https://github.com/CoinSpace/CoinSpace) ⭐ 468 | 🐛 23 | 🌐 Vue | 📅 2026-12-02 - A self-custodial multicurrency wallet for multiple platforms (Web and Tor).
+* 🔵 [Cashonize](https://cashonize.com/) [\[code\]](https://github.com/cashonize/cashonize-wallet) ⭐ 23 | 🐛 108 | 🌐 TypeScript | 📅 2026-12-02 -  An experimental web wallet for CashTokens.
 * [BCH Merchant PoS](https://pos.cash) [\[code\]](https://github.com/softwareverde/pos-cash) ⭐ 9 | 🐛 1 | 🌐 JavaScript | 📅 2024-04-11 - Bitcoin Cash Web Point of Sale, from SoftwareVerde.
 * [PSF wallet](https://wallet.fullstack.cash/) [\[code\]](https://github.com/Permissionless-Software-Foundation/gatsby-ipfs-web-wallet) ⭐ 6 | 🐛 7 | 🌐 JavaScript | 📅 2023-07-13 - An web wallet with SLP support.
 
 ### Paper/Offline Generator
 
 * [Bitcoin.com Paper Wallet](https://paperwallet.bitcoin.com/) [\[code\]](https://github.com/Bitcoin-com/paperwallet.bitcoin.com) ⭐ 105 | 🐛 8 | 🌐 HTML | 📅 2022-02-16 - A fork of the cashaddress.org paper wallet
-* [Cash Address Generator](https://cashaddress.org/) [\[code\]](https://github.com/theantnest/bccaddress) ⭐ 90 | 🐛 3 | 🌐 HTML | 📅 2026-04-13 - reputable javascript address generator suitable for offline use.
+* [Cash Address Generator](https://cashaddress.org/) [\[code\]](https://github.com/theantnest/bccaddress) ⭐ 90 | 🐛 4 | 🌐 HTML | 📅 2026-04-13 - reputable javascript address generator suitable for offline use.
 * [Stamps](https://stamps.cash/#/) [\[code\]](https://github.com/harvmaster/CashStamps) ⭐ 7 | 🐛 2 | 🌐 Vue | 📅 2026-10-21 - Create reclaimable BCH wallets
 * [Paytaca Paper Wallet](https://paperwallet.paytaca.com/#/)  [\[code\]](https://github.com/paytaca/paperwallet) ⭐ 2 | 🐛 0 | 🌐 Vue | 📅 2026-08-06 - Generate stylish and secure Bitcoin Cash (BCH) paper wallets.
 * Keep Bitcoin Free Paper Wallet [\[code\]](https://github.com/KeepBitcoinFree-org/paper.keepbitcoinfree.org) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2023-07-21 - A fork of the Bitcoin.com paper wallet
@@ -216,7 +216,7 @@ Bitcoin Cash is supported on hundreds of exchanges, these are a few.
 
 ## Network
 
-* [Johoe's Bitcoin Mempool Statistics](https://jochen-hoenicke.de/queue/) [\[code\]](https://github.com/jhoenicke/mempool) ⭐ 346 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-14 - Colorful mempool graphs.
+* [Johoe's Bitcoin Mempool Statistics](https://jochen-hoenicke.de/queue/) [\[code\]](https://github.com/jhoenicke/mempool) ⭐ 347 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-14 - Colorful mempool graphs.
 * [Tx Street](https://txcity.io/v/bch-eth) [\[code\]](https://github.com/txstreet/txstreet) ⭐ 52 | 🐛 4 | 🌐 JavaScript | 📅 2024-03-31 - a live blockchain transaction and mempool visualizer.
 * [Electrum Server Status for BCH](https://1209k.com/bitcoin-eye/ele.php?chain=bch) [\[or tBCH\]](https://1209k.com/bitcoin-eye/ele.php?chain=tbch) - A 1209k hosted list of electrum servers
 * [Oracles.Cash](https://oracles.cash/) [\[Best Practices\]](https://gitlab.com/GeneralProtocols/priceoracle/library#best-practices-for-price-oracle-consumers) [\[spec\]](https://gitlab.com/GeneralProtocols/priceoracle/specification) - Price oracles for Bitcoin Cash
@@ -332,7 +332,7 @@ Just some good charities for the world at large.
 
 ### Point of Sale Clients
 
-* 🔵 [Paytaca](https://www.paytaca.com/) [\[apk\]](https://github.com/paytaca/paytaca-app/releases) ⭐ 59 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-01 [\[code\]](https://github.com/paytaca/paytaca-app) ⭐ 59 | 🐛 15 | 🌐 JavaScript | 📅 2026-12-01 - A mobile wallet with integrated POS.
+* 🔵 [Paytaca](https://www.paytaca.com/) [\[apk\]](https://github.com/paytaca/paytaca-app/releases) ⭐ 59 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-02 [\[code\]](https://github.com/paytaca/paytaca-app) ⭐ 59 | 🐛 16 | 🌐 JavaScript | 📅 2026-12-02 - A mobile wallet with integrated POS.
 * [pos.cash](https://pos.cash) [\[code\]](https://github.com/softwareverde/pos-cash) ⭐ 9 | 🐛 1 | 🌐 JavaScript | 📅 2024-04-11 - a non-custodial web-based point of sale BCH client.
 
 ### Non-Custodial Payment Processors
@@ -369,7 +369,7 @@ Just some good charities for the world at large.
 
 [Bitcoin Cash Standards](https://bitcoincashstandards.org) is a site dedicated to collecting, some of which are listed below:
 
-* [Payment Requests Specification (BIP-0070)](https://github.com/bitcoin/bips/blob/master/bip-0070.mediawiki) ⭐ 11,057 | 🐛 68 | 🌐 Wikitext | 📅 2026-12-01 - For dealing with invoice style payments at specific amounts.
+* [Payment Requests Specification (BIP-0070)](https://github.com/bitcoin/bips/blob/master/bip-0070.mediawiki) ⭐ 11,058 | 🐛 68 | 🌐 Wikitext | 📅 2026-12-02 - For dealing with invoice style payments at specific amounts.
 * [CashFusion](https://cashfusion.org) [\[spec\]](https://github.com/cashshuffle/spec/blob/master/CASHFUSION.md) ⭐ 25 | 🐛 11 | 📅 2020-09-07 - a privacy protocol for privately and trustlessly joining coin amounts.
 * 🔵 [CashTokens](https://cashtokens.org/) [\[code\]](https://github.com/cashtokens/cashtokens.org) ⭐ 21 | 🐛 4 | 🌐 JavaScript | 📅 2025-10-14 - Specification for CashTokens.
 * [Electrum Cash Protocol (Fulcrum)](https://electrum-cash-protocol.readthedocs.io/en/latest/) [\[code\]](https://github.com/cculianu/electrum-cash-protocol) ⭐ 14 | 🐛 2 | 🌐 Python | 📅 2026-05-08 - ElectrumX Protocol for [fulcrum](https://fulcrumserver.org) (UTXO indexer/SPV service).
@@ -414,10 +414,10 @@ Anyone may propose an improvement to Bitcoin Cash, but the responsibility is on 
 
 ### Tooling
 
-* 🔵 [Cashscript](https://cashscript.org/docs/basics/about/) [\[code\]](https://github.com/Bitcoin-com/cashscript) ⭐ 135 | 🐛 74 | 🌐 TypeScript | 📅 2026-12-01 [\[playground\]](https://playground.cashscript.org/) - a solidity-style language that compiles to Bitcoin Cash Script.
+* 🔵 [Cashscript](https://cashscript.org/docs/basics/about/) [\[code\]](https://github.com/Bitcoin-com/cashscript) ⭐ 135 | 🐛 77 | 🌐 TypeScript | 📅 2026-12-02 [\[playground\]](https://playground.cashscript.org/) - a solidity-style language that compiles to Bitcoin Cash Script.
 * 🔵 [bitauth ide](https://ide.bitauth.com/) [\[code\]](https://github.com/bitauth/bitauth-ide) ⭐ 96 | 🐛 21 | 🌐 TypeScript | 📅 2025-09-05 [\[video intro\]](https://www.youtube.com/watch?v=o-igo-adS8E) - an integrated development environment for bitcoin authentication.
 * [meep](https://github.com/gcash/meep) ⭐ 25 | 🐛 1 | 🌐 Go | 📅 2026-10-28 - a command line Bitcoin Cash script debugger.
-* [Cashscript VSCode plugin](https://marketplace.visualstudio.com/items?itemName=CashScript.cashscript-vscode) [\[code\]](https://github.com/CashScript/vscode-cashscript) ⭐ 9 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-06 - Visual Studio Code extension for cashscript.
+* [Cashscript VSCode plugin](https://marketplace.visualstudio.com/items?itemName=CashScript.cashscript-vscode) [\[code\]](https://github.com/CashScript/vscode-cashscript) ⭐ 9 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-02 - Visual Studio Code extension for cashscript.
 * [AutoCove](https://github.com/TinosNitso/AutoCove-Plugin) ⭐ 4 | 🐛 2 | 🌐 Python | 📅 2022-03-07 - Electrum-cash script decoder.
 * [BCH Stack Wizard](https://bitjson.github.io/bch-wizard/) [\[code\]](https://github.com/bitjson/bch-wizard) ⭐ 3 | 🐛 0 | 🌐 HTML | 📅 2025-02-12 - A tool for finding the optimal script to transform a stack state.
 
@@ -452,7 +452,7 @@ Below is a list of projects using CashScript and/or BitcoinScript.
 
 ### See Also
 
-* [Examples in documentation](https://cashscript.org/docs/language/examples) and [examples in the CashScript github](https://github.com/CashScript/cashscript/tree/master/examples) ⭐ 135 | 🐛 74 | 🌐 TypeScript | 📅 2026-12-01.
+* [Examples in documentation](https://cashscript.org/docs/language/examples) and [examples in the CashScript github](https://github.com/CashScript/cashscript/tree/master/examples) ⭐ 135 | 🐛 77 | 🌐 TypeScript | 📅 2026-12-02.
 
 * [BADGERS\_0: Bitcoin Application Developer Guidelines - Environmental Risks & Survival](https://bitcoincashresearch.org/t/bitcoin-application-developer-guidelines-environmental-risks-survival/1470)
 
@@ -466,9 +466,9 @@ Below is a list of projects using CashScript and/or BitcoinScript.
 
 ### Full Nodes
 
-* 🔵 [bchd](https://bchd.cash/) [\[code\]](https://github.com/gcash/bchd) ⭐ 296 | 🐛 35 | 🌐 Go | 📅 2026-11-28 [\[docs\]](https://github.com/gcash/bchd/tree/master/docs) ⭐ 296 | 🐛 35 | 🌐 Go | 📅 2026-11-28 - alternative implementation written in Go (golang)
+* 🔵 [bchd](https://bchd.cash/) [\[code\]](https://github.com/gcash/bchd) ⭐ 296 | 🐛 39 | 🌐 Go | 📅 2026-12-01 [\[docs\]](https://github.com/gcash/bchd/tree/master/docs) ⭐ 296 | 🐛 39 | 🌐 Go | 📅 2026-12-01 - alternative implementation written in Go (golang)
 * 🔵 [Bitcoin Verde](https://bitcoinverde.org/) [\[code\]](https://github.com/softwareverde/bitcoin-verde) ⭐ 53 | 🐛 3 | 🌐 Java | 📅 2025-06-05 [\[docs\]](https://explorer.bitcoinverde.org/documentation/) - java implementation with the goal of being interoperable with mining nodes.
-* 🔵 [Knuth](https://kth.cash/) [\[code\]](https://github.com/k-nuth/kth) ⭐ 7 | 🐛 219 | 🌐 C++ | 📅 2026-12-01 - a high performance implementation of the Bitcoin protocol focused on applications needing extra capacity and resilience.
+* 🔵 [Knuth](https://kth.cash/) [\[code\]](https://github.com/k-nuth/kth) ⭐ 7 | 🐛 216 | 🌐 C++ | 📅 2026-12-02 - a high performance implementation of the Bitcoin protocol focused on applications needing extra capacity and resilience.
 * 🔵 [BCHN](https://bitcoincashnode.org/) [\[code\]](https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node) [\[docs\]](https://docs.bitcoincashnode.org/) - a descendant of the Bitcoin Core and Bitcoin ABC software projects with independent development team. C/C++.
 * 🔵 [Flowee the Hub](https://flowee.org/) [\[code\]](https://codeberg.org/Flowee/thehub) - a node supporting a suite of software focused on payment integration. C++
 
@@ -493,7 +493,7 @@ Below is a list of projects using CashScript and/or BitcoinScript.
 
 ### Typescript
 
-* [`<qr-code>`](https://github.com/bitjson/qr-code) ⭐ 1,385 | 🐛 14 | 🌐 TypeScript | 📅 2023-02-28 [\[demo\]](https://qr.bitjson.com/) – A no-framework, no-dependencies, customizable, animate-able, SVG-based `<qr-code>` HTML element.
+* [`<qr-code>`](https://github.com/bitjson/qr-code) ⭐ 1,384 | 🐛 14 | 🌐 TypeScript | 📅 2023-02-28 [\[demo\]](https://qr.bitjson.com/) – A no-framework, no-dependencies, customizable, animate-able, SVG-based `<qr-code>` HTML element.
 * 🔵 [Libauth](https://libauth.org/) [\[code\]](https://github.com/bitauth/libauth) ⭐ 289 | 🐛 35 | 🌐 TypeScript | 📅 2025-09-19 - an ultra-lightweight, zero-dependency library for Bitcoin Cash and Bitauth applications. (Formerly `bitcoin-ts`.)
 * 🔵 [mainnet-js](https://mainnet.cash/) [\[code\]](https://github.com/mainnet-cash/mainnet-js) ⭐ 34 | 🐛 31 | 🌐 TypeScript | 📅 2026-08-19 - Typescript library, also available over rest.
 * 🔵 [cashlab](https://github.com/hosseinzoda/cashlab) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-08 - High-level packages to do defi in the BCH network
@@ -527,7 +527,7 @@ Below is a list of projects using CashScript and/or BitcoinScript.
 
 ### C\#
 
-* [BitcoinCashClient](https://github.com/david-shattuck/BitcoinCashClient) ⭐ 8 | 🐛 0 | 🌐 C# | 📅 2026-11-18 - Simple C# Library for Bitcoin Cash
+* [BitcoinCashClient](https://github.com/david-shattuck/BitcoinCashClient) ⭐ 8 | 🐛 0 | 🌐 C# | 📅 2026-12-01 - Simple C# Library for Bitcoin Cash
 
 ### PHP
 
@@ -628,4 +628,4 @@ The Permissionless Software Foundation is actively maintaining an SLP wallet and
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
